@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Task Manager</title>
+  <link rel="stylesheet" href="css/style.css"
+</head>
+<body>
+  <header class="header">
+    <a href="#top" class="logo">TaskManager</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#form-sec">Add Task</a>
+      <a href="#tasks-sec">Tasks</a>
+      <a href="#categories-sec">Categories</a>
+    </nav>
+    <span class="profile">Student</span>
+  </header>
+
+  <main id="top" class="page">
+    <section id="dashboard" class="section">
+      <h1>Personal Task Manager</h1>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <p class="stat-num">4</p>
+          <h2>Total Tasks</h2>
+        </div>
+        <div class="stat-card">
+          <p class="stat-num">2</p>
+          <h2>Pending</h2>
+        </div>
+        <div class="stat-card">
+          <p class="stat-num">1</p>
+          <h2>Completed</h2>
+        </div>
+        <div class="stat-card">
+          <p class="stat-num">1</p>
+          <h2>Overdue</h2>
+        </div>
+      </div>
+    </section>
+
+    <section id="form-sec" class="section card-box">
+      <h2>Create Task</h2>
+      <form class="task-form" action="#" method="post">
+        <div class="field">
+          <label for="title">Task Title</label>
+          <input id="title" type="text" placeholder="Task title" required />
+        </div>
+        <div class="field">
+          <label for="category">Category</label>
+          <select id="category">
+            <option>Study</option>
+            <option>Bootcamp</option>
+            <option>Personal</option>
+            <option>Health</option>
+            <option>Errands</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="priority">Priority</label>
+          <select id="priority">
+            <option>Low</option>
+            <option>Medium</option>
+            <option>High</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="due">Due Date</label>
+          <input id="due" type="date" />
+        </div>
+        <div class="field">
+          <label for="notes">Notes</label>
+          <textarea id="notes" rows="2" placeholder="Notes..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-add">Add Task</button>
+      </form>
+    </section>
+
+    <section class="section card-box">
+      <h2>Search &amp; Filter</h2>
+      <div class="filter-grid">
+        <div class="field">
+          <label for="search">Search</label>
+          <input id="search" type="search" placeholder="Search..." />
+        </div>
+        <div class="field">
+          <label for="status">Status</label>
+          <select id="status">
+            <option>All</option>
+            <option>Pending</option>
+            <option>Completed</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="prio-filter">Priority</label>
+          <select id="prio-filter">
+            <option>All</option>
+            <option>High</option>
+            <option>Medium</option>
+            <option>Low</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section id="tasks-sec" class="section">
+      <h2>Tasks</h2>
+      <div class="tasks-grid">
+        <article class="task-card">
+          <div class="task-head">
+            <h3>Style Task Manager</h3>
+            <span class="badge prio-high">High</span>
+          </div>
+          <p>Build responsive CSS layout.</p>
+          <div class="task-tags">
+            <span class="badge status-pending">Pending</span>
+            <span class="cat-tag">Bootcamp</span>
+          </div>
+          <div class="task-btns">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-del">Delete</button>
+          </div>
+        </article>
+
+        <article class="task-card done">
+          <div class="task-head">
+            <h3>Practice Flexbox &amp; Grid</h3>
+            <span class="badge prio-med">Medium</span>
+          </div>
+          <p>Test mobile and desktop views.</p>
+          <div class="task-tags">
+            <span class="badge status-done">Completed</span>
+            <span class="cat-tag">Study</span>
+          </div>
+          <div class="task-btns">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-del">Delete</button>
+          </div>
+        </article>
+
+        <article class="task-card">
+          <div class="task-head">
+            <h3>Review Notes</h3>
+            <span class="badge prio-low">Low</span>
+          </div>
+          <p>Organize study summary.</p>
+          <div class="task-tags">
+            <span class="badge status-pending">Pending</span>
+            <span class="cat-tag">Personal</span>
+          </div>
+          <div class="task-btns">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-del">Delete</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="categories-sec" class="section">
+      <h2>Categories</h2>
+      <div class="cats-grid">
+        <div class="cat-card c1"><h3>Study</h3><p>Classes</p></div>
+        <div class="cat-card c2"><h3>Bootcamp</h3><p>Projects</p></div>
+        <div class="cat-card c3"><h3>Personal</h3><p>Daily life</p></div>
+        <div class="cat-card c4"><h3>Health</h3><p>Wellness</p></div>
+        <div class="cat-card c5"><h3>Errands</h3><p>Tasks</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Personal Task Manager — CSS Bootcamp Session #02</p>
+  </footer>
+</body>
+</html>
+
+  
+        
